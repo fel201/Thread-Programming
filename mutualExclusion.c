@@ -29,7 +29,7 @@ unsigned odd(unsigned long num) { return num % 2; }
 void do1000Transactions(unsigned long id) {
    for (unsigned i = 0; i < 1000; i++) {
       if ( odd( id ) ) {  
-         deposit(100.00, );   // odd threads deposit
+         deposit(100.00);   // odd threads deposit
       } else {
          withdraw(100.00);  // even threads withdraw
       }
