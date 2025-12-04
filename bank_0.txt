@@ -1,0 +1,4083 @@
+Thread id 7: 
+Saldo da conta indice 0: 0.00
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 0 não possui >=900.00 para enviar pro banco 1
+
+
+Thread ID 7: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 7: 
+Saldo da conta indice 0: 279.00
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 0 não possui >=1099.00 para enviar pro banco 3
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 3 não possui >=1127.00 para enviar pro banco 0
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 2 não possui >=1904.00 para enviar pro banco 0
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 0 não possui >=326.00 para enviar pro banco 1
+
+
+Thread ID 1: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 1: 
+Saldo da conta indice 0: 279.00
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 0 não possui >=2249.00 para enviar pro banco 3
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 1 não possui >=1400.00 para enviar pro banco 0
+
+
+Thread id 5: 
+Conta 3 transferiu 2445.00 para conta 0 com sucesso!
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 2 não possui >=2931.00 para enviar pro banco 0
+
+
+Thread ID 6: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 6: 
+Saldo da conta indice 0: 3826.00
+
+
+Thread id 6: 
+Conta 0 transferiu 1951.00 para conta 1 com sucesso!
+
+
+Thread id 4: 
+Saldo da conta indice 0: 1875.00
+
+
+Thread id 4: 
+Conta 0 transferiu 772.00 para conta 1 com sucesso!
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 4 não possui >=2390.00 para enviar pro banco 0
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 4 não possui >=2516.00 para enviar pro banco 0
+
+
+Thread id 1: 
+Conta 2 transferiu 918.00 para conta 0 com sucesso!
+
+
+Thread id 5: 
+Conta 3 transferiu 2070.00 para conta 0 com sucesso!
+
+
+Thread id 5: 
+Saldo da conta indice 0: 4091.00
+
+
+Thread id 5: 
+Conta 0 transferiu 1819.00 para conta 1 com sucesso!
+
+
+Thread ID 2: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 2: 
+Saldo da conta indice 0: 2272.00
+
+
+Thread id 2: 
+Conta 0 transferiu 106.00 para conta 1 com sucesso!
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 4 não possui >=1771.00 para enviar pro banco 0
+
+
+Thread id 4: 
+Erro durante a transferência: Conta 3 não possui >=2907.00 para enviar pro banco 0
+
+
+Thread id 7: 
+Conta 1 transferiu 42.00 para conta 0 com sucesso!
+
+
+Thread id 7: 
+Conta 0 transferiu 1832.00 para conta 3 com sucesso!
+
+
+Thread ID 7: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 7: 
+Saldo da conta indice 0: 376.00
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 0 não possui >=2831.00 para enviar pro banco 1
+
+
+Thread id 7: 
+Saldo da conta indice 0: 376.00
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 0 não possui >=660.00 para enviar pro banco 3
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 2 não possui >=2370.00 para enviar pro banco 0
+
+
+Thread id 6: 
+Saldo da conta indice 0: 376.00
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 0 não possui >=2988.00 para enviar pro banco 2
+
+
+Thread ID 6: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 6: 
+Saldo da conta indice 0: 344.00
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 0 não possui >=1913.00 para enviar pro banco 2
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 2 não possui >=2741.00 para enviar pro banco 0
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 4 não possui >=399.00 para enviar pro banco 0
+
+
+Thread id 2: 
+Conta 2 transferiu 468.00 para conta 0 com sucesso!
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 4 não possui >=1372.00 para enviar pro banco 0
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 3 não possui >=2939.00 para enviar pro banco 0
+
+
+Thread id 6: 
+Conta 2 transferiu 166.00 para conta 0 com sucesso!
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 4 não possui >=2515.00 para enviar pro banco 0
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 2 não possui >=1508.00 para enviar pro banco 0
+
+
+Thread id 2: 
+Conta 2 transferiu 1026.00 para conta 0 com sucesso!
+
+
+Thread id 2: 
+Conta 0 transferiu 1692.00 para conta 3 com sucesso!
+
+
+Thread id 6: 
+Conta 3 transferiu 2177.00 para conta 0 com sucesso!
+
+
+Thread id 4: 
+Conta 3 transferiu 483.00 para conta 0 com sucesso!
+
+
+Thread id 7: 
+Conta 3 transferiu 388.00 para conta 0 com sucesso!
+
+
+Thread id 7: 
+Conta 0 transferiu 2716.00 para conta 3 com sucesso!
+
+
+Thread id 3: 
+Conta 2 transferiu 2433.00 para conta 0 com sucesso!
+
+
+Thread id 1: 
+Conta 3 transferiu 943.00 para conta 0 com sucesso!
+
+
+Thread ID 4: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 4: 
+Saldo da conta indice 0: 5408.00
+
+
+Thread id 4: 
+Conta 0 transferiu 2262.00 para conta 2 com sucesso!
+
+
+Thread id 5: 
+Conta 3 transferiu 2038.00 para conta 0 com sucesso!
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 4 não possui >=1331.00 para enviar pro banco 0
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 3 não possui >=1992.00 para enviar pro banco 0
+
+
+Thread id 7: 
+Conta 2 transferiu 433.00 para conta 0 com sucesso!
+
+
+Thread id 7: 
+Conta 0 transferiu 850.00 para conta 1 com sucesso!
+
+
+Thread ID 7: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 7: 
+Saldo da conta indice 0: 3205.00
+
+
+Thread id 7: 
+Conta 0 transferiu 1766.00 para conta 3 com sucesso!
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 1 não possui >=2282.00 para enviar pro banco 0
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 2 não possui >=2489.00 para enviar pro banco 0
+
+
+Thread ID 5: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 5: 
+Saldo da conta indice 0: 2077.00
+
+
+Thread id 5: 
+Conta 0 transferiu 2055.00 para conta 4 com sucesso!
+
+
+Thread ID 7: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 7: 
+Saldo da conta indice 0: 456.00
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 0 não possui >=2735.00 para enviar pro banco 1
+
+
+Thread id 7: 
+Saldo da conta indice 0: 456.00
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 0 não possui >=2213.00 para enviar pro banco 2
+
+
+Thread id 1: 
+Conta 1 transferiu 2153.00 para conta 0 com sucesso!
+
+
+Thread id 4: 
+Erro durante a transferência: Conta 2 não possui >=996.00 para enviar pro banco 0
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 2 não possui >=929.00 para enviar pro banco 0
+
+
+Thread id 6: 
+Conta 0 transferiu 1946.00 para conta 3 com sucesso!
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 0 não possui >=1727.00 para enviar pro banco 3
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 3 não possui >=746.00 para enviar pro banco 0
+
+
+Thread id 7: 
+Conta 1 transferiu 1084.00 para conta 0 com sucesso!
+
+
+Thread ID 2: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 2: 
+Saldo da conta indice 0: 3770.00
+
+
+Thread id 2: 
+Conta 0 transferiu 2052.00 para conta 1 com sucesso!
+
+
+Thread ID 2: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 2: 
+Saldo da conta indice 0: 1718.00
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 0 não possui >=2305.00 para enviar pro banco 2
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 2 não possui >=991.00 para enviar pro banco 0
+
+
+Thread id 3: 
+Conta 2 transferiu 736.00 para conta 0 com sucesso!
+
+
+Thread id 1: 
+Conta 1 transferiu 702.00 para conta 0 com sucesso!
+
+
+Thread id 4: 
+Erro durante a transferência: Conta 1 não possui >=492.00 para enviar pro banco 0
+
+
+Thread ID 4: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 4: 
+Saldo da conta indice 0: 1569.00
+
+
+Thread id 4: 
+Erro durante a transferência: Conta 0 não possui >=2299.00 para enviar pro banco 4
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 4 não possui >=2401.00 para enviar pro banco 0
+
+
+Thread ID 1: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 1: 
+Saldo da conta indice 0: 1523.00
+
+
+Thread id 1: 
+Conta 0 transferiu 1217.00 para conta 2 com sucesso!
+
+
+Thread ID 7: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 7: 
+Saldo da conta indice 0: 132.00
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 0 não possui >=1584.00 para enviar pro banco 3
+
+
+Thread ID 7: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 7: 
+Saldo da conta indice 0: 132.00
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 0 não possui >=1817.00 para enviar pro banco 4
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 0 não possui >=1708.00 para enviar pro banco 1
+
+
+Thread id 6: 
+Conta 0 transferiu 31.00 para conta 3 com sucesso!
+
+
+Thread id 3: 
+Conta 2 transferiu 655.00 para conta 0 com sucesso!
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 1 não possui >=2383.00 para enviar pro banco 0
+
+
+Thread ID 4: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 4: 
+Saldo da conta indice 0: 1002.00
+
+
+Thread id 4: 
+Erro durante a transferência: Conta 0 não possui >=1271.00 para enviar pro banco 1
+
+
+Thread id 5: 
+Conta 2 transferiu 1966.00 para conta 0 com sucesso!
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 4 não possui >=2104.00 para enviar pro banco 0
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 3 não possui >=1402.00 para enviar pro banco 0
+
+
+Thread ID 7: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 7: 
+Saldo da conta indice 0: 541.00
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 0 não possui >=633.00 para enviar pro banco 2
+
+
+Thread id 1: 
+Saldo da conta indice 0: 541.00
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 0 não possui >=1872.00 para enviar pro banco 3
+
+
+Thread ID 1: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 1: 
+Saldo da conta indice 0: 649.00
+
+
+Thread id 1: 
+Conta 0 transferiu 616.00 para conta 2 com sucesso!
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 0 não possui >=1350.00 para enviar pro banco 1
+
+
+Thread id 5: 
+Conta 4 transferiu 932.00 para conta 0 com sucesso!
+
+
+Thread id 2: 
+Conta 2 transferiu 999.00 para conta 0 com sucesso!
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 4 não possui >=1197.00 para enviar pro banco 0
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 2 não possui >=2543.00 para enviar pro banco 0
+
+
+Thread id 4: 
+Erro durante a transferência: Conta 1 não possui >=1307.00 para enviar pro banco 0
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 0 não possui >=2637.00 para enviar pro banco 3
+
+
+Thread id 5: 
+Saldo da conta indice 0: 1964.00
+
+
+Thread id 5: 
+Conta 0 transferiu 1840.00 para conta 4 com sucesso!
+
+
+Thread ID 5: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 5: 
+Saldo da conta indice 0: 124.00
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 0 não possui >=811.00 para enviar pro banco 2
+
+
+Thread id 7: 
+Conta 4 transferiu 2136.00 para conta 0 com sucesso!
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 2 não possui >=2506.00 para enviar pro banco 0
+
+
+Thread ID 2: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 2: 
+Saldo da conta indice 0: 778.00
+
+
+Thread id 2: 
+Conta 0 transferiu 216.00 para conta 1 com sucesso!
+
+
+Thread id 4: 
+Erro durante a transferência: Conta 4 não possui >=2050.00 para enviar pro banco 0
+
+
+Thread id 4: 
+Erro durante a transferência: Conta 0 não possui >=967.00 para enviar pro banco 3
+
+
+Thread ID 4: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 4: 
+Saldo da conta indice 0: 1135.00
+
+
+Thread id 4: 
+Erro durante a transferência: Conta 0 não possui >=1938.00 para enviar pro banco 2
+
+
+Thread ID 4: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 4: 
+Saldo da conta indice 0: 1135.00
+
+
+Thread id 4: 
+Erro durante a transferência: Conta 0 não possui >=2355.00 para enviar pro banco 2
+
+
+Thread id 4: 
+Conta 2 transferiu 103.00 para conta 0 com sucesso!
+
+
+Thread id 4: 
+Conta 2 transferiu 108.00 para conta 0 com sucesso!
+
+
+Thread ID 5: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 5: 
+Saldo da conta indice 0: 1346.00
+
+
+Thread id 5: 
+Conta 0 transferiu 845.00 para conta 3 com sucesso!
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 1 não possui >=1977.00 para enviar pro banco 0
+
+
+Thread ID 6: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 6: 
+Saldo da conta indice 0: 1274.00
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 0 não possui >=2374.00 para enviar pro banco 4
+
+
+Thread id 4: 
+Erro durante a transferência: Conta 3 não possui >=2788.00 para enviar pro banco 0
+
+
+Thread id 1: 
+Conta 2 transferiu 1401.00 para conta 0 com sucesso!
+
+
+Thread id 3: 
+Conta 0 transferiu 27.00 para conta 4 com sucesso!
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 3 não possui >=1195.00 para enviar pro banco 0
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 2 não possui >=1441.00 para enviar pro banco 0
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 2 não possui >=2084.00 para enviar pro banco 0
+
+
+Thread id 6: 
+Saldo da conta indice 0: 2648.00
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 0 não possui >=2822.00 para enviar pro banco 2
+
+
+Thread id 1: 
+Saldo da conta indice 0: 2648.00
+
+
+Thread id 1: 
+Conta 0 transferiu 1448.00 para conta 2 com sucesso!
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 2 não possui >=1914.00 para enviar pro banco 0
+
+
+Thread ID 1: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 1: 
+Saldo da conta indice 0: 65.00
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 0 não possui >=577.00 para enviar pro banco 1
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 1 não possui >=1473.00 para enviar pro banco 0
+
+
+Thread ID 7: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 7: 
+Saldo da conta indice 0: 18.00
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 0 não possui >=420.00 para enviar pro banco 3
+
+
+Thread id 7: 
+Saldo da conta indice 0: 18.00
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 0 não possui >=404.00 para enviar pro banco 3
+
+
+Thread ID 5: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 5: 
+Saldo da conta indice 0: 18.00
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 0 não possui >=2695.00 para enviar pro banco 3
+
+
+Thread ID 6: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 6: 
+Saldo da conta indice 0: 18.00
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 0 não possui >=1797.00 para enviar pro banco 3
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 0 não possui >=487.00 para enviar pro banco 3
+
+
+Thread id 1: 
+Conta 2 transferiu 769.00 para conta 0 com sucesso!
+
+
+Thread id 4: 
+Erro durante a transferência: Conta 3 não possui >=1591.00 para enviar pro banco 0
+
+
+Thread ID 5: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 5: 
+Saldo da conta indice 0: 455.00
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 0 não possui >=1856.00 para enviar pro banco 4
+
+
+Thread id 5: 
+Saldo da conta indice 0: 455.00
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 0 não possui >=2360.00 para enviar pro banco 1
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 0 não possui >=2437.00 para enviar pro banco 3
+
+
+Thread id 3: 
+Conta 4 transferiu 2650.00 para conta 0 com sucesso!
+
+
+Thread id 7: 
+Conta 1 transferiu 279.00 para conta 0 com sucesso!
+
+
+Thread id 7: 
+Conta 0 transferiu 658.00 para conta 1 com sucesso!
+
+
+Thread id 3: 
+Saldo da conta indice 0: 2726.00
+
+
+Thread id 3: 
+Conta 0 transferiu 2535.00 para conta 2 com sucesso!
+
+
+Thread id 3: 
+Conta 4 transferiu 2221.00 para conta 0 com sucesso!
+
+
+Thread ID 3: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 3: 
+Saldo da conta indice 0: 1186.00
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 0 não possui >=2694.00 para enviar pro banco 4
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 4 não possui >=1479.00 para enviar pro banco 0
+
+
+Thread id 2: 
+Conta 0 transferiu 367.00 para conta 3 com sucesso!
+
+
+Thread ID 2: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread ID 7: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 7: 
+Saldo da conta indice 0: 3045.00
+
+
+Thread id 7: 
+Conta 0 transferiu 413.00 para conta 3 com sucesso!
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 2 não possui >=2898.00 para enviar pro banco 0
+
+
+Thread id 4: 
+Erro durante a transferência: Conta 2 não possui >=2326.00 para enviar pro banco 0
+
+
+Thread id 4: 
+Conta 0 transferiu 1062.00 para conta 3 com sucesso!
+
+
+Thread id 2: 
+Saldo da conta indice 0: 1570.00
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 0 não possui >=2626.00 para enviar pro banco 2
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 0 não possui >=2884.00 para enviar pro banco 4
+
+
+Thread id 2: 
+Saldo da conta indice 0: 1570.00
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 0 não possui >=2826.00 para enviar pro banco 2
+
+
+Thread id 6: 
+Conta 2 transferiu 241.00 para conta 0 com sucesso!
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 1 não possui >=2764.00 para enviar pro banco 0
+
+
+Thread id 2: 
+Saldo da conta indice 0: 1811.00
+
+
+Thread id 2: 
+Conta 0 transferiu 253.00 para conta 1 com sucesso!
+
+
+Thread ID 5: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 5: 
+Saldo da conta indice 0: 1361.00
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 0 não possui >=2281.00 para enviar pro banco 1
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 3 não possui >=621.00 para enviar pro banco 0
+
+
+Thread id 6: 
+Conta 2 transferiu 727.00 para conta 0 com sucesso!
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 2 não possui >=2320.00 para enviar pro banco 0
+
+
+Thread id 3: 
+Conta 2 transferiu 246.00 para conta 0 com sucesso!
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 0 não possui >=2902.00 para enviar pro banco 3
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 2 não possui >=1899.00 para enviar pro banco 0
+
+
+Thread ID 4: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 4: 
+Saldo da conta indice 0: 468.00
+
+
+Thread id 4: 
+Erro durante a transferência: Conta 0 não possui >=2856.00 para enviar pro banco 3
+
+
+Thread id 4: 
+Conta 0 transferiu 436.00 para conta 3 com sucesso!
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 0 não possui >=907.00 para enviar pro banco 3
+
+
+Thread ID 2: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 2: 
+Saldo da conta indice 0: 669.00
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 0 não possui >=1199.00 para enviar pro banco 4
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 3 não possui >=2002.00 para enviar pro banco 0
+
+
+Thread id 4: 
+Erro durante a transferência: Conta 0 não possui >=941.00 para enviar pro banco 3
+
+
+Thread id 4: 
+Erro durante a transferência: Conta 0 não possui >=2408.00 para enviar pro banco 1
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 3 não possui >=1089.00 para enviar pro banco 0
+
+
+Thread ID 1: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 1: 
+Saldo da conta indice 0: 669.00
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 0 não possui >=956.00 para enviar pro banco 3
+
+
+Thread ID 3: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 3: 
+Saldo da conta indice 0: 689.00
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 0 não possui >=997.00 para enviar pro banco 4
+
+
+Thread ID 3: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 3: 
+Saldo da conta indice 0: 689.00
+
+
+Thread id 3: 
+Conta 0 transferiu 38.00 para conta 2 com sucesso!
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 3 não possui >=620.00 para enviar pro banco 0
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 4 não possui >=2976.00 para enviar pro banco 0
+
+
+Thread id 6: 
+Conta 0 transferiu 606.00 para conta 3 com sucesso!
+
+
+Thread ID 6: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 6: 
+Saldo da conta indice 0: 45.00
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 0 não possui >=2241.00 para enviar pro banco 3
+
+
+Thread ID 6: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 6: 
+Saldo da conta indice 0: 45.00
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 0 não possui >=1952.00 para enviar pro banco 3
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 4 não possui >=970.00 para enviar pro banco 0
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 0 não possui >=1302.00 para enviar pro banco 4
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 4 não possui >=2825.00 para enviar pro banco 0
+
+
+Thread id 4: 
+Saldo da conta indice 0: 45.00
+
+
+Thread id 4: 
+Erro durante a transferência: Conta 0 não possui >=1630.00 para enviar pro banco 3
+
+
+Thread id 5: 
+Saldo da conta indice 0: 45.00
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 0 não possui >=2225.00 para enviar pro banco 1
+
+
+Thread ID 6: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 6: 
+Saldo da conta indice 0: 45.00
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 0 não possui >=1144.00 para enviar pro banco 3
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 0 não possui >=1416.00 para enviar pro banco 3
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 2 não possui >=1464.00 para enviar pro banco 0
+
+
+Thread id 3: 
+Conta 4 transferiu 2519.00 para conta 0 com sucesso!
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 4 não possui >=2496.00 para enviar pro banco 0
+
+
+Thread ID 1: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 1: 
+Saldo da conta indice 0: 102.00
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 0 não possui >=2762.00 para enviar pro banco 3
+
+
+Thread id 4: 
+Erro durante a transferência: Conta 3 não possui >=1491.00 para enviar pro banco 0
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 3 não possui >=2660.00 para enviar pro banco 0
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 0 não possui >=2572.00 para enviar pro banco 3
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 4 não possui >=2266.00 para enviar pro banco 0
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 4 não possui >=2607.00 para enviar pro banco 0
+
+
+Thread id 4: 
+Saldo da conta indice 0: 102.00
+
+
+Thread id 4: 
+Conta 0 transferiu 77.00 para conta 3 com sucesso!
+
+
+Thread id 6: 
+Saldo da conta indice 0: 25.00
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 4 não possui >=2152.00 para enviar pro banco 0
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 0 não possui >=1062.00 para enviar pro banco 4
+
+
+Thread ID 2: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 2: 
+Saldo da conta indice 0: 2371.00
+
+
+Thread id 2: 
+Conta 0 transferiu 1957.00 para conta 4 com sucesso!
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 2 não possui >=2349.00 para enviar pro banco 0
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 1 não possui >=2317.00 para enviar pro banco 0
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 2 não possui >=1783.00 para enviar pro banco 0
+
+
+Thread ID 5: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 5: 
+Saldo da conta indice 0: 2016.00
+
+
+Thread id 5: 
+Conta 0 transferiu 635.00 para conta 4 com sucesso!
+
+
+Thread id 3: 
+Saldo da conta indice 0: 1381.00
+
+
+Thread id 3: 
+Conta 0 transferiu 1177.00 para conta 3 com sucesso!
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 0 não possui >=1661.00 para enviar pro banco 3
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 0 não possui >=2717.00 para enviar pro banco 3
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 2 não possui >=2868.00 para enviar pro banco 0
+
+
+Thread ID 5: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 5: 
+Saldo da conta indice 0: 204.00
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 0 não possui >=689.00 para enviar pro banco 1
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 2 não possui >=1427.00 para enviar pro banco 0
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 2 não possui >=843.00 para enviar pro banco 0
+
+
+Thread ID 1: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 1: 
+Saldo da conta indice 0: 204.00
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 0 não possui >=843.00 para enviar pro banco 1
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 3 não possui >=2573.00 para enviar pro banco 0
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 0 não possui >=1217.00 para enviar pro banco 3
+
+
+Thread ID 3: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 3: 
+Saldo da conta indice 0: 204.00
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 0 não possui >=651.00 para enviar pro banco 3
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 2 não possui >=1288.00 para enviar pro banco 0
+
+
+Thread id 4: 
+Erro durante a transferência: Conta 4 não possui >=864.00 para enviar pro banco 0
+
+
+Thread ID 2: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 2: 
+Saldo da conta indice 0: 204.00
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 0 não possui >=1365.00 para enviar pro banco 2
+
+
+Thread ID 1: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 1: 
+Saldo da conta indice 0: 447.00
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 0 não possui >=2329.00 para enviar pro banco 4
+
+
+Thread ID 7: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 7: 
+Saldo da conta indice 0: 447.00
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 0 não possui >=549.00 para enviar pro banco 1
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 0 não possui >=1303.00 para enviar pro banco 1
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 4 não possui >=2146.00 para enviar pro banco 0
+
+
+Thread id 3: 
+Saldo da conta indice 0: 447.00
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 0 não possui >=2080.00 para enviar pro banco 4
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 0 não possui >=1742.00 para enviar pro banco 4
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 3 não possui >=2789.00 para enviar pro banco 0
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 2 não possui >=2637.00 para enviar pro banco 0
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 2 não possui >=1361.00 para enviar pro banco 0
+
+
+Thread id 4: 
+Erro durante a transferência: Conta 2 não possui >=1262.00 para enviar pro banco 0
+
+
+Thread id 4: 
+Erro durante a transferência: Conta 2 não possui >=2163.00 para enviar pro banco 0
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 4 não possui >=2619.00 para enviar pro banco 0
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 3 não possui >=1943.00 para enviar pro banco 0
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 0 não possui >=921.00 para enviar pro banco 3
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 0 não possui >=946.00 para enviar pro banco 3
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 4 não possui >=1398.00 para enviar pro banco 0
+
+
+Thread id 4: 
+Erro durante a transferência: Conta 2 não possui >=2240.00 para enviar pro banco 0
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 1 não possui >=2932.00 para enviar pro banco 0
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 0 não possui >=977.00 para enviar pro banco 3
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 0 não possui >=1626.00 para enviar pro banco 3
+
+
+Thread ID 6: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 6: 
+Saldo da conta indice 0: 221.00
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 0 não possui >=2032.00 para enviar pro banco 1
+
+
+Thread id 1: 
+Saldo da conta indice 0: 221.00
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 0 não possui >=2388.00 para enviar pro banco 2
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 0 não possui >=2311.00 para enviar pro banco 3
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 3 não possui >=1935.00 para enviar pro banco 0
+
+
+Thread id 4: 
+Erro durante a transferência: Conta 2 não possui >=2048.00 para enviar pro banco 0
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 3 não possui >=1217.00 para enviar pro banco 0
+
+
+Thread id 1: 
+Conta 4 transferiu 1118.00 para conta 0 com sucesso!
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 4 não possui >=800.00 para enviar pro banco 0
+
+
+Thread id 2: 
+Conta 4 transferiu 213.00 para conta 0 com sucesso!
+
+
+Thread id 2: 
+Conta 0 transferiu 737.00 para conta 3 com sucesso!
+
+
+Thread ID 5: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 5: 
+Saldo da conta indice 0: 588.00
+
+
+Thread id 5: 
+Conta 0 transferiu 56.00 para conta 4 com sucesso!
+
+
+Thread id 4: 
+Conta 2 transferiu 839.00 para conta 0 com sucesso!
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 2 não possui >=987.00 para enviar pro banco 0
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 0 não possui >=1848.00 para enviar pro banco 1
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 2 não possui >=2788.00 para enviar pro banco 0
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 0 não possui >=2876.00 para enviar pro banco 3
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 3 não possui >=1252.00 para enviar pro banco 0
+
+
+Thread id 2: 
+Conta 0 transferiu 892.00 para conta 3 com sucesso!
+
+
+Thread ID 2: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 2: 
+Saldo da conta indice 0: 1520.00
+
+
+Thread id 2: 
+Conta 0 transferiu 1466.00 para conta 2 com sucesso!
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 0 não possui >=2562.00 para enviar pro banco 3
+
+
+Thread id 1: 
+Saldo da conta indice 0: 54.00
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 0 não possui >=1676.00 para enviar pro banco 4
+
+
+Thread ID 1: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 1: 
+Saldo da conta indice 0: 54.00
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 0 não possui >=2435.00 para enviar pro banco 1
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 0 não possui >=2632.00 para enviar pro banco 3
+
+
+Thread ID 4: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 4: 
+Saldo da conta indice 0: 1700.00
+
+
+Thread id 4: 
+Conta 0 transferiu 843.00 para conta 2 com sucesso!
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 4 não possui >=2350.00 para enviar pro banco 0
+
+
+Thread ID 3: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 3: 
+Saldo da conta indice 0: 356.00
+
+
+Thread id 1: 
+Conta 2 transferiu 495.00 para conta 0 com sucesso!
+
+
+Thread ID 4: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 4: 
+Saldo da conta indice 0: 851.00
+
+
+Thread id 4: 
+Erro durante a transferência: Conta 0 não possui >=1329.00 para enviar pro banco 2
+
+
+Thread id 6: 
+Saldo da conta indice 0: 851.00
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 0 não possui >=1336.00 para enviar pro banco 2
+
+
+Thread ID 6: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 6: 
+Saldo da conta indice 0: 2690.00
+
+
+Thread id 6: 
+Conta 0 transferiu 2580.00 para conta 3 com sucesso!
+
+
+Thread id 4: 
+Conta 2 transferiu 612.00 para conta 0 com sucesso!
+
+
+Thread ID 4: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 4: 
+Saldo da conta indice 0: 2822.00
+
+
+Thread id 4: 
+Conta 0 transferiu 1224.00 para conta 1 com sucesso!
+
+
+Thread ID 4: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 4: 
+Saldo da conta indice 0: 1582.00
+
+
+Thread id 4: 
+Conta 0 transferiu 1002.00 para conta 1 com sucesso!
+
+
+Thread ID 5: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 5: 
+Saldo da conta indice 0: 3094.00
+
+
+Thread id 5: 
+Conta 0 transferiu 712.00 para conta 3 com sucesso!
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 1 não possui >=2741.00 para enviar pro banco 0
+
+
+Thread id 3: 
+Conta 0 transferiu 1972.00 para conta 4 com sucesso!
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 3 não possui >=2846.00 para enviar pro banco 0
+
+
+Thread id 1: 
+Conta 3 transferiu 75.00 para conta 0 com sucesso!
+
+
+Thread ID 6: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 6: 
+Saldo da conta indice 0: 485.00
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 0 não possui >=1957.00 para enviar pro banco 2
+
+
+Thread id 7: 
+Conta 2 transferiu 212.00 para conta 0 com sucesso!
+
+
+Thread ID 7: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 7: 
+Saldo da conta indice 0: 349.00
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 0 não possui >=2953.00 para enviar pro banco 3
+
+
+Thread id 4: 
+Conta 0 transferiu 53.00 para conta 1 com sucesso!
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 3 não possui >=2313.00 para enviar pro banco 0
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 2 não possui >=2719.00 para enviar pro banco 0
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 0 não possui >=1811.00 para enviar pro banco 3
+
+
+Thread id 5: 
+Saldo da conta indice 0: 296.00
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 0 não possui >=2354.00 para enviar pro banco 1
+
+
+Thread id 2: 
+Conta 1 transferiu 1711.00 para conta 0 com sucesso!
+
+
+Thread id 4: 
+Conta 3 transferiu 1838.00 para conta 0 com sucesso!
+
+
+Thread ID 7: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 7: 
+Saldo da conta indice 0: 2584.00
+
+
+Thread id 7: 
+Conta 0 transferiu 2426.00 para conta 2 com sucesso!
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 4 não possui >=1895.00 para enviar pro banco 0
+
+
+Thread id 1: 
+Conta 3 transferiu 656.00 para conta 0 com sucesso!
+
+
+Thread id 1: 
+Conta 2 transferiu 604.00 para conta 0 com sucesso!
+
+
+Thread id 3: 
+Saldo da conta indice 0: 1418.00
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 0 não possui >=2299.00 para enviar pro banco 1
+
+
+Thread id 4: 
+Erro durante a transferência: Conta 2 não possui >=2557.00 para enviar pro banco 0
+
+
+Thread id 5: 
+Conta 1 transferiu 78.00 para conta 0 com sucesso!
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 2 não possui >=1413.00 para enviar pro banco 0
+
+
+Thread id 6: 
+Conta 2 transferiu 698.00 para conta 0 com sucesso!
+
+
+Thread ID 6: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 6: 
+Saldo da conta indice 0: 2346.00
+
+
+Thread id 6: 
+Conta 0 transferiu 1084.00 para conta 2 com sucesso!
+
+
+Thread ID 6: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 6: 
+Saldo da conta indice 0: 758.00
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 0 não possui >=1830.00 para enviar pro banco 2
+
+
+Thread id 1: 
+Saldo da conta indice 0: 758.00
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 0 não possui >=2783.00 para enviar pro banco 2
+
+
+Thread id 3: 
+Conta 4 transferiu 881.00 para conta 0 com sucesso!
+
+
+Thread id 2: 
+Saldo da conta indice 0: 1639.00
+
+
+Thread id 2: 
+Conta 0 transferiu 530.00 para conta 4 com sucesso!
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 0 não possui >=1701.00 para enviar pro banco 3
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 3 não possui >=2264.00 para enviar pro banco 0
+
+
+Thread ID 7: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 7: 
+Saldo da conta indice 0: 1688.00
+
+
+Thread id 7: 
+Conta 0 transferiu 1215.00 para conta 4 com sucesso!
+
+
+Thread ID 4: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 4: 
+Saldo da conta indice 0: 473.00
+
+
+Thread id 4: 
+Erro durante a transferência: Conta 0 não possui >=1388.00 para enviar pro banco 4
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 0 não possui >=2732.00 para enviar pro banco 3
+
+
+Thread ID 5: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 5: 
+Saldo da conta indice 0: 473.00
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 0 não possui >=1379.00 para enviar pro banco 3
+
+
+Thread id 1: 
+Conta 1 transferiu 233.00 para conta 0 com sucesso!
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 4 não possui >=2131.00 para enviar pro banco 0
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 1 não possui >=1724.00 para enviar pro banco 0
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 2 não possui >=2090.00 para enviar pro banco 0
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 4 não possui >=2039.00 para enviar pro banco 0
+
+
+Thread id 5: 
+Conta 2 transferiu 120.00 para conta 0 com sucesso!
+
+
+Thread ID 4: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 4: 
+Saldo da conta indice 0: 1670.00
+
+
+Thread id 4: 
+Conta 0 transferiu 1465.00 para conta 2 com sucesso!
+
+
+Thread id 4: 
+Conta 2 transferiu 2194.00 para conta 0 com sucesso!
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 3 não possui >=1796.00 para enviar pro banco 0
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 3 não possui >=2886.00 para enviar pro banco 0
+
+
+Thread id 2: 
+Saldo da conta indice 0: 2399.00
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 0 não possui >=2854.00 para enviar pro banco 1
+
+
+Thread id 7: 
+Conta 0 transferiu 667.00 para conta 1 com sucesso!
+
+
+Thread id 1: 
+Conta 0 transferiu 137.00 para conta 3 com sucesso!
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 0 não possui >=1856.00 para enviar pro banco 3
+
+
+Thread id 6: 
+Conta 0 transferiu 927.00 para conta 3 com sucesso!
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 0 não possui >=2482.00 para enviar pro banco 2
+
+
+Thread ID 4: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 4: 
+Saldo da conta indice 0: 668.00
+
+
+Thread id 4: 
+Erro durante a transferência: Conta 0 não possui >=1153.00 para enviar pro banco 2
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 3 não possui >=1856.00 para enviar pro banco 0
+
+
+Thread ID 2: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 2: 
+Saldo da conta indice 0: 2658.00
+
+
+Thread id 2: 
+Conta 0 transferiu 1710.00 para conta 2 com sucesso!
+
+
+Thread ID 2: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 2: 
+Saldo da conta indice 0: 948.00
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 0 não possui >=2937.00 para enviar pro banco 3
+
+
+Thread ID 2: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 2: 
+Saldo da conta indice 0: 2241.00
+
+
+Thread id 2: 
+Conta 0 transferiu 0.00 para conta 1 com sucesso!
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 1 não possui >=1842.00 para enviar pro banco 0
+
+
+Thread id 4: 
+Conta 2 transferiu 683.00 para conta 0 com sucesso!
+
+
+Thread id 4: 
+Conta 2 transferiu 484.00 para conta 0 com sucesso!
+
+
+Thread ID 6: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 6: 
+Saldo da conta indice 0: 2151.00
+
+
+Thread id 6: 
+Conta 0 transferiu 1287.00 para conta 3 com sucesso!
+
+
+Thread id 3: 
+Conta 2 transferiu 1923.00 para conta 0 com sucesso!
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 2 não possui >=1310.00 para enviar pro banco 0
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 4 não possui >=2248.00 para enviar pro banco 0
+
+
+Thread ID 2: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 2: 
+Saldo da conta indice 0: 319.00
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 0 não possui >=623.00 para enviar pro banco 2
+
+
+Thread id 4: 
+Conta 3 transferiu 362.00 para conta 0 com sucesso!
+
+
+Thread id 1: 
+Conta 3 transferiu 2836.00 para conta 0 com sucesso!
+
+
+Thread ID 1: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 1: 
+Saldo da conta indice 0: 3516.00
+
+
+Thread id 1: 
+Conta 0 transferiu 933.00 para conta 4 com sucesso!
+
+
+Thread id 1: 
+Conta 0 transferiu 517.00 para conta 4 com sucesso!
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 0 não possui >=2391.00 para enviar pro banco 3
+
+
+Thread id 5: 
+Saldo da conta indice 0: 2066.00
+
+
+Thread id 5: 
+Conta 0 transferiu 168.00 para conta 3 com sucesso!
+
+
+Thread id 6: 
+Conta 0 transferiu 1246.00 para conta 3 com sucesso!
+
+
+Thread id 1: 
+Conta 4 transferiu 979.00 para conta 0 com sucesso!
+
+
+Thread id 4: 
+Saldo da conta indice 0: 1631.00
+
+
+Thread id 4: 
+Conta 0 transferiu 1376.00 para conta 4 com sucesso!
+
+
+Thread ID 4: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 4: 
+Saldo da conta indice 0: 255.00
+
+
+Thread id 4: 
+Erro durante a transferência: Conta 0 não possui >=2568.00 para enviar pro banco 2
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 0 não possui >=1937.00 para enviar pro banco 3
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 2 não possui >=2809.00 para enviar pro banco 0
+
+
+Thread ID 7: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 7: 
+Saldo da conta indice 0: 255.00
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 0 não possui >=2596.00 para enviar pro banco 1
+
+
+Thread id 4: 
+Erro durante a transferência: Conta 0 não possui >=1946.00 para enviar pro banco 3
+
+
+Thread id 4: 
+Saldo da conta indice 0: 255.00
+
+
+Thread id 4: 
+Erro durante a transferência: Conta 0 não possui >=2223.00 para enviar pro banco 3
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 2 não possui >=2669.00 para enviar pro banco 0
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 0 não possui >=877.00 para enviar pro banco 3
+
+
+Thread ID 1: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 1: 
+Saldo da conta indice 0: 255.00
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 0 não possui >=858.00 para enviar pro banco 2
+
+
+Thread ID 6: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 6: 
+Saldo da conta indice 0: 255.00
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 0 não possui >=1722.00 para enviar pro banco 1
+
+
+Thread id 4: 
+Erro durante a transferência: Conta 2 não possui >=2249.00 para enviar pro banco 0
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 2 não possui >=1198.00 para enviar pro banco 0
+
+
+Thread id 5: 
+Conta 0 transferiu 201.00 para conta 3 com sucesso!
+
+
+Thread ID 3: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 3: 
+Saldo da conta indice 0: 54.00
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 0 não possui >=1052.00 para enviar pro banco 4
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 0 não possui >=1892.00 para enviar pro banco 3
+
+
+Thread ID 3: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 3: 
+Saldo da conta indice 0: 162.00
+
+
+Thread id 3: 
+Conta 0 transferiu 8.00 para conta 4 com sucesso!
+
+
+Thread ID 5: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 5: 
+Saldo da conta indice 0: 154.00
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 0 não possui >=2443.00 para enviar pro banco 3
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 0 não possui >=1558.00 para enviar pro banco 4
+
+
+Thread id 7: 
+Conta 2 transferiu 1544.00 para conta 0 com sucesso!
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 0 não possui >=2052.00 para enviar pro banco 3
+
+
+Thread id 7: 
+Conta 0 transferiu 1606.00 para conta 3 com sucesso!
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 2 não possui >=2686.00 para enviar pro banco 0
+
+
+Thread id 2: 
+Conta 4 transferiu 123.00 para conta 0 com sucesso!
+
+
+Thread id 6: 
+Conta 2 transferiu 509.00 para conta 0 com sucesso!
+
+
+Thread id 6: 
+Saldo da conta indice 0: 724.00
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 0 não possui >=2626.00 para enviar pro banco 2
+
+
+Thread ID 6: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 6: 
+Saldo da conta indice 0: 724.00
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 0 não possui >=2064.00 para enviar pro banco 3
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 4 não possui >=1039.00 para enviar pro banco 0
+
+
+Thread id 4: 
+Saldo da conta indice 0: 724.00
+
+
+Thread id 4: 
+Erro durante a transferência: Conta 0 não possui >=1702.00 para enviar pro banco 1
+
+
+Thread ID 1: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 1: 
+Saldo da conta indice 0: 724.00
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 0 não possui >=2734.00 para enviar pro banco 3
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 4 não possui >=847.00 para enviar pro banco 0
+
+
+Thread id 3: 
+Conta 1 transferiu 1488.00 para conta 0 com sucesso!
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 2 não possui >=2199.00 para enviar pro banco 0
+
+
+Thread id 5: 
+Conta 3 transferiu 470.00 para conta 0 com sucesso!
+
+
+Thread id 5: 
+Conta 0 transferiu 357.00 para conta 3 com sucesso!
+
+
+Thread ID 5: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 5: 
+Saldo da conta indice 0: 4539.00
+
+
+Thread id 5: 
+Conta 0 transferiu 1596.00 para conta 4 com sucesso!
+
+
+Thread id 6: 
+Conta 4 transferiu 1591.00 para conta 0 com sucesso!
+
+
+Thread id 2: 
+Conta 0 transferiu 972.00 para conta 4 com sucesso!
+
+
+Thread id 4: 
+Saldo da conta indice 0: 3562.00
+
+
+Thread id 4: 
+Conta 0 transferiu 2104.00 para conta 1 com sucesso!
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 4 não possui >=2679.00 para enviar pro banco 0
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 3 não possui >=2388.00 para enviar pro banco 0
+
+
+Thread ID 5: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 5: 
+Saldo da conta indice 0: 1458.00
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 0 não possui >=2907.00 para enviar pro banco 3
+
+
+Thread ID 7: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 7: 
+Saldo da conta indice 0: 1458.00
+
+
+Thread id 7: 
+Conta 0 transferiu 648.00 para conta 3 com sucesso!
+
+
+Thread ID 7: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 7: 
+Saldo da conta indice 0: 907.00
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 0 não possui >=2060.00 para enviar pro banco 4
+
+
+Thread id 2: 
+Conta 0 transferiu 666.00 para conta 3 com sucesso!
+
+
+Thread id 4: 
+Conta 4 transferiu 204.00 para conta 0 com sucesso!
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 3 não possui >=654.00 para enviar pro banco 0
+
+
+Thread ID 6: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 6: 
+Saldo da conta indice 0: 307.00
+
+
+Thread id 6: 
+Conta 0 transferiu 61.00 para conta 3 com sucesso!
+
+
+Thread id 2: 
+Conta 1 transferiu 2808.00 para conta 0 com sucesso!
+
+
+Thread id 7: 
+Conta 0 transferiu 226.00 para conta 3 com sucesso!
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 4 não possui >=1589.00 para enviar pro banco 0
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 3 não possui >=2911.00 para enviar pro banco 0
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 2 não possui >=826.00 para enviar pro banco 0
+
+
+Thread ID 4: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 4: 
+Saldo da conta indice 0: 2281.00
+
+
+Thread id 4: 
+Erro durante a transferência: Conta 0 não possui >=2379.00 para enviar pro banco 4
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 3 não possui >=977.00 para enviar pro banco 0
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 1 não possui >=804.00 para enviar pro banco 0
+
+
+Thread id 4: 
+Erro durante a transferência: Conta 3 não possui >=1723.00 para enviar pro banco 0
+
+
+Thread ID 4: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 4: 
+Saldo da conta indice 0: 3728.00
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 1 não possui >=25.00 para enviar pro banco 0
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 3 não possui >=2491.00 para enviar pro banco 0
+
+
+Thread id 5: 
+Conta 0 transferiu 2101.00 para conta 3 com sucesso!
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 1 não possui >=2019.00 para enviar pro banco 0
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 2 não possui >=736.00 para enviar pro banco 0
+
+
+Thread id 1: 
+Conta 0 transferiu 1412.00 para conta 3 com sucesso!
+
+
+Thread id 7: 
+Conta 3 transferiu 2516.00 para conta 0 com sucesso!
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 1 não possui >=2832.00 para enviar pro banco 0
+
+
+Thread ID 3: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 3: 
+Saldo da conta indice 0: 3552.00
+
+
+Thread id 3: 
+Conta 0 transferiu 2934.00 para conta 4 com sucesso!
+
+
+Thread ID 1: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 1: 
+Saldo da conta indice 0: 618.00
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 0 não possui >=1695.00 para enviar pro banco 3
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 4 não possui >=2432.00 para enviar pro banco 0
+
+
+Thread id 4: 
+Erro durante a transferência: Conta 0 não possui >=1554.00 para enviar pro banco 2
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 3 não possui >=1253.00 para enviar pro banco 0
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 0 não possui >=671.00 para enviar pro banco 3
+
+
+Thread id 5: 
+Conta 2 transferiu 672.00 para conta 0 com sucesso!
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 1 não possui >=1913.00 para enviar pro banco 0
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 0 não possui >=2492.00 para enviar pro banco 4
+
+
+Thread id 6: 
+Conta 2 transferiu 420.00 para conta 0 com sucesso!
+
+
+Thread ID 4: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 4: 
+Saldo da conta indice 0: 2791.00
+
+
+Thread id 4: 
+Conta 0 transferiu 689.00 para conta 1 com sucesso!
+
+
+Thread id 5: 
+Conta 1 transferiu 261.00 para conta 0 com sucesso!
+
+
+Thread ID 6: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 6: 
+Saldo da conta indice 0: 241.00
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 0 não possui >=2679.00 para enviar pro banco 1
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 0 não possui >=1461.00 para enviar pro banco 3
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 4 não possui >=691.00 para enviar pro banco 0
+
+
+Thread id 2: 
+Conta 2 transferiu 2659.00 para conta 0 com sucesso!
+
+
+Thread id 4: 
+Conta 2 transferiu 1339.00 para conta 0 com sucesso!
+
+
+Thread id 1: 
+Conta 3 transferiu 676.00 para conta 0 com sucesso!
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 3 não possui >=2229.00 para enviar pro banco 0
+
+
+Thread ID 6: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 6: 
+Saldo da conta indice 0: 4164.00
+
+
+Thread id 6: 
+Conta 0 transferiu 630.00 para conta 4 com sucesso!
+
+
+Thread id 6: 
+Conta 0 transferiu 52.00 para conta 4 com sucesso!
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 3 não possui >=1771.00 para enviar pro banco 0
+
+
+Thread ID 7: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 6: 
+Erro durante a transferência: Conta 3 não possui >=2497.00 para enviar pro banco 0
+
+
+Thread ID 5: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 5: 
+Saldo da conta indice 0: 534.00
+
+
+Thread id 5: 
+Conta 0 transferiu 330.00 para conta 4 com sucesso!
+
+
+Thread id 7: 
+Saldo da conta indice 0: 204.00
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 0 não possui >=1523.00 para enviar pro banco 1
+
+
+Thread ID 7: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 7: 
+Saldo da conta indice 0: 204.00
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 0 não possui >=2687.00 para enviar pro banco 1
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 3 não possui >=2085.00 para enviar pro banco 0
+
+
+Thread id 6: 
+Saldo da conta indice 0: 204.00
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 0 não possui >=289.00 para enviar pro banco 4
+
+
+Thread id 2: 
+Saldo da conta indice 0: 204.00
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 0 não possui >=2030.00 para enviar pro banco 2
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 0 não possui >=2612.00 para enviar pro banco 4
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 2 não possui >=2288.00 para enviar pro banco 0
+
+
+Thread id 5: 
+Conta 1 transferiu 491.00 para conta 0 com sucesso!
+
+
+Thread id 4: 
+Erro durante a transferência: Conta 1 não possui >=1484.00 para enviar pro banco 0
+
+
+Thread id 6: 
+Saldo da conta indice 0: 695.00
+
+
+Thread id 6: 
+Conta 0 transferiu 587.00 para conta 4 com sucesso!
+
+
+Thread id 7: 
+Conta 3 transferiu 124.00 para conta 0 com sucesso!
+
+
+Thread ID 2: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 2: 
+Saldo da conta indice 0: 232.00
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 0 não possui >=1353.00 para enviar pro banco 2
+
+
+Thread ID 2: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 2: 
+Saldo da conta indice 0: 330.00
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 0 não possui >=2436.00 para enviar pro banco 2
+
+
+Thread id 3: 
+Conta 2 transferiu 332.00 para conta 0 com sucesso!
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 2 não possui >=1338.00 para enviar pro banco 0
+
+
+Thread ID 6: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 6: 
+Saldo da conta indice 0: 1907.00
+
+
+Thread id 6: 
+Conta 0 transferiu 1720.00 para conta 2 com sucesso!
+
+
+Thread id 4: 
+Saldo da conta indice 0: 187.00
+
+
+Thread id 4: 
+Erro durante a transferência: Conta 0 não possui >=1456.00 para enviar pro banco 3
+
+
+Thread id 5: 
+Conta 4 transferiu 395.00 para conta 0 com sucesso!
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 1 não possui >=918.00 para enviar pro banco 0
+
+
+Thread id 7: 
+Saldo da conta indice 0: 582.00
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 0 não possui >=1806.00 para enviar pro banco 3
+
+
+Thread id 4: 
+Erro durante a transferência: Conta 3 não possui >=2701.00 para enviar pro banco 0
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 0 não possui >=2931.00 para enviar pro banco 3
+
+
+Thread id 1: 
+Conta 3 transferiu 654.00 para conta 0 com sucesso!
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 3 não possui >=2015.00 para enviar pro banco 0
+
+
+Thread id 2: 
+Conta 2 transferiu 764.00 para conta 0 com sucesso!
+
+
+Thread id 2: 
+Saldo da conta indice 0: 2000.00
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 0 não possui >=2321.00 para enviar pro banco 3
+
+
+Thread id 4: 
+Conta 3 transferiu 361.00 para conta 0 com sucesso!
+
+
+Thread ID 1: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 1: 
+Saldo da conta indice 0: 1183.00
+
+
+Thread id 1: 
+Conta 0 transferiu 36.00 para conta 2 com sucesso!
+
+
+Thread ID 5: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 5: 
+Saldo da conta indice 0: 3509.00
+
+
+Thread id 5: 
+Conta 0 transferiu 1710.00 para conta 1 com sucesso!
+
+
+Thread id 3: 
+Saldo da conta indice 0: 1799.00
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 0 não possui >=2584.00 para enviar pro banco 3
+
+
+Thread id 2: 
+Conta 4 transferiu 1303.00 para conta 0 com sucesso!
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 2 não possui >=1664.00 para enviar pro banco 0
+
+
+Thread id 2: 
+Conta 0 transferiu 1468.00 para conta 4 com sucesso!
+
+
+Thread id 7: 
+Conta 4 transferiu 2889.00 para conta 0 com sucesso!
+
+
+Thread ID 4: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 4: 
+Saldo da conta indice 0: 4395.00
+
+
+Thread id 4: 
+Conta 0 transferiu 1351.00 para conta 1 com sucesso!
+
+
+Thread id 7: 
+Conta 0 transferiu 152.00 para conta 4 com sucesso!
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 2 não possui >=2289.00 para enviar pro banco 0
+
+
+Thread ID 7: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 7: 
+Saldo da conta indice 0: 789.00
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 0 não possui >=2535.00 para enviar pro banco 2
+
+
+Thread id 6: 
+Conta 4 transferiu 43.00 para conta 0 com sucesso!
+
+
+Thread id 4: 
+Conta 2 transferiu 716.00 para conta 0 com sucesso!
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 3 não possui >=1321.00 para enviar pro banco 0
+
+
+Thread id 3: 
+Saldo da conta indice 0: 1548.00
+
+
+Thread id 3: 
+Conta 0 transferiu 1446.00 para conta 3 com sucesso!
+
+
+Thread ID 7: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 7: 
+Saldo da conta indice 0: 102.00
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 0 não possui >=1791.00 para enviar pro banco 2
+
+
+Thread ID 7: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 7: 
+Saldo da conta indice 0: 102.00
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 0 não possui >=830.00 para enviar pro banco 2
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 2 não possui >=1984.00 para enviar pro banco 0
+
+
+Thread id 5: 
+Saldo da conta indice 0: 102.00
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 0 não possui >=2413.00 para enviar pro banco 3
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 0 não possui >=2268.00 para enviar pro banco 1
+
+
+Thread id 4: 
+Saldo da conta indice 0: 102.00
+
+
+Thread id 4: 
+Erro durante a transferência: Conta 0 não possui >=659.00 para enviar pro banco 2
+
+
+Thread id 4: 
+Conta 2 transferiu 1079.00 para conta 0 com sucesso!
+
+
+Thread id 4: 
+Erro durante a transferência: Conta 0 não possui >=1277.00 para enviar pro banco 3
+
+
+Thread ID 4: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 4: 
+Saldo da conta indice 0: 1181.00
+
+
+Thread id 4: 
+Erro durante a transferência: Conta 0 não possui >=2257.00 para enviar pro banco 2
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 1 não possui >=2541.00 para enviar pro banco 0
+
+
+Thread id 3: 
+Conta 0 transferiu 671.00 para conta 4 com sucesso!
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 3 não possui >=2087.00 para enviar pro banco 0
+
+
+Thread id 5: 
+Conta 4 transferiu 137.00 para conta 0 com sucesso!
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 0 não possui >=1737.00 para enviar pro banco 1
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 1 não possui >=1432.00 para enviar pro banco 0
+
+
+Thread id 4: 
+Erro durante a transferência: Conta 3 não possui >=2921.00 para enviar pro banco 0
+
+
+Thread id 4: 
+Erro durante a transferência: Conta 1 não possui >=2213.00 para enviar pro banco 0
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 0 não possui >=2932.00 para enviar pro banco 3
+
+
+Thread id 3: 
+Conta 0 transferiu 112.00 para conta 3 com sucesso!
+
+
+Thread ID 3: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 3: 
+Saldo da conta indice 0: 1101.00
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 0 não possui >=2366.00 para enviar pro banco 2
+
+
+Thread id 1: 
+Saldo da conta indice 0: 1101.00
+
+
+Thread id 1: 
+Conta 0 transferiu 204.00 para conta 3 com sucesso!
+
+
+Thread id 4: 
+Conta 3 transferiu 2488.00 para conta 0 com sucesso!
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 2 não possui >=2741.00 para enviar pro banco 0
+
+
+Thread id 6: 
+Conta 1 transferiu 1455.00 para conta 0 com sucesso!
+
+
+Thread ID 6: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 6: 
+Saldo da conta indice 0: 3940.00
+
+
+Thread id 6: 
+Conta 0 transferiu 1927.00 para conta 4 com sucesso!
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 0 não possui >=2383.00 para enviar pro banco 3
+
+
+Thread id 5: 
+Conta 2 transferiu 103.00 para conta 0 com sucesso!
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 3 não possui >=1499.00 para enviar pro banco 0
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 2 não possui >=1548.00 para enviar pro banco 0
+
+
+Thread id 4: 
+Erro durante a transferência: Conta 3 não possui >=2566.00 para enviar pro banco 0
+
+
+Thread ID 7: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 7: 
+Saldo da conta indice 0: 2462.00
+
+
+Thread id 7: 
+Conta 0 transferiu 217.00 para conta 3 com sucesso!
+
+
+Thread ID 2: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 2: 
+Saldo da conta indice 0: 3460.00
+
+
+Thread id 2: 
+Conta 0 transferiu 2941.00 para conta 2 com sucesso!
+
+
+Thread id 4: 
+Conta 3 transferiu 840.00 para conta 0 com sucesso!
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 1 não possui >=2302.00 para enviar pro banco 0
+
+
+Thread id 6: 
+Conta 2 transferiu 962.00 para conta 0 com sucesso!
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 4 não possui >=1393.00 para enviar pro banco 0
+
+
+Thread ID 5: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 5: 
+Saldo da conta indice 0: 2056.00
+
+
+Thread id 5: 
+Conta 0 transferiu 1728.00 para conta 2 com sucesso!
+
+
+Thread id 6: 
+Conta 2 transferiu 416.00 para conta 0 com sucesso!
+
+
+Thread ID 7: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 7: 
+Saldo da conta indice 0: 744.00
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 0 não possui >=831.00 para enviar pro banco 4
+
+
+Thread id 4: 
+Conta 2 transferiu 2936.00 para conta 0 com sucesso!
+
+
+Thread id 3: 
+Conta 3 transferiu 136.00 para conta 0 com sucesso!
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 1 não possui >=1291.00 para enviar pro banco 0
+
+
+Thread id 2: 
+Conta 0 transferiu 2697.00 para conta 3 com sucesso!
+
+
+Thread id 2: 
+Conta 0 transferiu 47.00 para conta 3 com sucesso!
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 1 não possui >=999.00 para enviar pro banco 0
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 0 não possui >=2153.00 para enviar pro banco 4
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 0 não possui >=2037.00 para enviar pro banco 3
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 2 não possui >=1899.00 para enviar pro banco 0
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 1 não possui >=484.00 para enviar pro banco 0
+
+
+Thread id 2: 
+Conta 3 transferiu 2801.00 para conta 0 com sucesso!
+
+
+Thread id 4: 
+Conta 0 transferiu 1187.00 para conta 3 com sucesso!
+
+
+Thread id 4: 
+Erro durante a transferência: Conta 4 não possui >=1436.00 para enviar pro banco 0
+
+
+Thread id 6: 
+Conta 0 transferiu 766.00 para conta 1 com sucesso!
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 4 não possui >=434.00 para enviar pro banco 0
+
+
+Thread id 1: 
+Conta 3 transferiu 1289.00 para conta 0 com sucesso!
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 3 não possui >=2545.00 para enviar pro banco 0
+
+
+Thread id 3: 
+Saldo da conta indice 0: 3209.00
+
+
+Thread id 3: 
+Conta 0 transferiu 758.00 para conta 2 com sucesso!
+
+
+Thread id 6: 
+Conta 1 transferiu 1941.00 para conta 0 com sucesso!
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 1 não possui >=1809.00 para enviar pro banco 0
+
+
+Thread ID 6: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 6: 
+Saldo da conta indice 0: 3727.00
+
+
+Thread id 6: 
+Conta 0 transferiu 1455.00 para conta 2 com sucesso!
+
+
+Thread id 4: 
+Conta 1 transferiu 329.00 para conta 0 com sucesso!
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 4 não possui >=1836.00 para enviar pro banco 0
+
+
+Thread id 7: 
+Saldo da conta indice 0: 2601.00
+
+
+Thread id 7: 
+Conta 0 transferiu 2059.00 para conta 3 com sucesso!
+
+
+Thread id 3: 
+Conta 2 transferiu 1046.00 para conta 0 com sucesso!
+
+
+Thread ID 1: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 1: 
+Saldo da conta indice 0: 1107.00
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 0 não possui >=1448.00 para enviar pro banco 4
+
+
+Thread id 4: 
+Conta 3 transferiu 1370.00 para conta 0 com sucesso!
+
+
+Thread ID 6: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 6: 
+Saldo da conta indice 0: 2477.00
+
+
+Thread id 6: 
+Conta 0 transferiu 1627.00 para conta 4 com sucesso!
+
+
+Thread id 7: 
+Conta 2 transferiu 211.00 para conta 0 com sucesso!
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 3 não possui >=1710.00 para enviar pro banco 0
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 1 não possui >=1979.00 para enviar pro banco 0
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 0 não possui >=2953.00 para enviar pro banco 1
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 0 não possui >=1552.00 para enviar pro banco 3
+
+
+Thread ID 3: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 3: 
+Saldo da conta indice 0: 1400.00
+
+
+Thread id 3: 
+Conta 0 transferiu 495.00 para conta 2 com sucesso!
+
+
+Thread id 4: 
+Erro durante a transferência: Conta 2 não possui >=1469.00 para enviar pro banco 0
+
+
+Thread id 4: 
+Erro durante a transferência: Conta 0 não possui >=1817.00 para enviar pro banco 3
+
+
+Thread ID 6: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 6: 
+Saldo da conta indice 0: 905.00
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 0 não possui >=2603.00 para enviar pro banco 1
+
+
+Thread id 5: 
+Conta 2 transferiu 1507.00 para conta 0 com sucesso!
+
+
+Thread id 2: 
+Conta 3 transferiu 77.00 para conta 0 com sucesso!
+
+
+Thread id 4: 
+Erro durante a transferência: Conta 1 não possui >=2215.00 para enviar pro banco 0
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 2 não possui >=2455.00 para enviar pro banco 0
+
+
+Thread id 3: 
+Conta 4 transferiu 498.00 para conta 0 com sucesso!
+
+
+Thread id 3: 
+Conta 2 transferiu 38.00 para conta 0 com sucesso!
+
+
+Thread id 4: 
+Erro durante a transferência: Conta 3 não possui >=1497.00 para enviar pro banco 0
+
+
+Thread ID 5: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 5: 
+Saldo da conta indice 0: 1438.00
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 0 não possui >=2513.00 para enviar pro banco 3
+
+
+Thread ID 6: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 6: 
+Saldo da conta indice 0: 880.00
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 0 não possui >=954.00 para enviar pro banco 3
+
+
+Thread ID 6: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 6: 
+Saldo da conta indice 0: 1173.00
+
+
+Thread id 6: 
+Conta 0 transferiu 269.00 para conta 3 com sucesso!
+
+
+Thread id 3: 
+Conta 1 transferiu 1148.00 para conta 0 com sucesso!
+
+
+Thread id 3: 
+Conta 0 transferiu 702.00 para conta 3 com sucesso!
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 2 não possui >=1688.00 para enviar pro banco 0
+
+
+Thread ID 7: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 7: 
+Saldo da conta indice 0: 1350.00
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 0 não possui >=2057.00 para enviar pro banco 4
+
+
+Thread id 3: 
+Conta 1 transferiu 769.00 para conta 0 com sucesso!
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 1 não possui >=1724.00 para enviar pro banco 0
+
+
+Thread ID 5: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 5: 
+Saldo da conta indice 0: 132.00
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 0 não possui >=1245.00 para enviar pro banco 3
+
+
+Thread id 5: 
+Saldo da conta indice 0: 132.00
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 0 não possui >=1410.00 para enviar pro banco 1
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 0 não possui >=596.00 para enviar pro banco 3
+
+
+Thread ID 1: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 1: 
+Saldo da conta indice 0: 132.00
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 0 não possui >=1691.00 para enviar pro banco 4
+
+
+Thread ID 4: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 4: 
+Saldo da conta indice 0: 132.00
+
+
+Thread id 4: 
+Erro durante a transferência: Conta 0 não possui >=612.00 para enviar pro banco 3
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 0 não possui >=1512.00 para enviar pro banco 3
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 4 não possui >=2858.00 para enviar pro banco 0
+
+
+Thread ID 5: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 5: 
+Saldo da conta indice 0: 132.00
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 0 não possui >=2043.00 para enviar pro banco 4
+
+
+Thread ID 5: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 5: 
+Saldo da conta indice 0: 132.00
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 0 não possui >=588.00 para enviar pro banco 4
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 1 não possui >=2696.00 para enviar pro banco 0
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 4 não possui >=1909.00 para enviar pro banco 0
+
+
+Thread id 5: 
+Saldo da conta indice 0: 132.00
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 0 não possui >=2503.00 para enviar pro banco 4
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 2 não possui >=548.00 para enviar pro banco 0
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 2 não possui >=589.00 para enviar pro banco 0
+
+
+Thread ID 1: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 1: 
+Saldo da conta indice 0: 132.00
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 0 não possui >=317.00 para enviar pro banco 3
+
+
+Thread ID 2: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 2: 
+Saldo da conta indice 0: 964.00
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 0 não possui >=2003.00 para enviar pro banco 4
+
+
+Thread ID 5: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 5: 
+Saldo da conta indice 0: 878.00
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 0 não possui >=1711.00 para enviar pro banco 2
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 0 não possui >=1956.00 para enviar pro banco 3
+
+
+Thread ID 2: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 2: 
+Saldo da conta indice 0: 1917.00
+
+
+Thread id 2: 
+Conta 0 transferiu 352.00 para conta 1 com sucesso!
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 0 não possui >=1911.00 para enviar pro banco 3
+
+
+Thread ID 3: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 3: 
+Saldo da conta indice 0: 329.00
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 0 não possui >=1642.00 para enviar pro banco 3
+
+
+Thread id 6: 
+Conta 4 transferiu 900.00 para conta 0 com sucesso!
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 3 não possui >=1557.00 para enviar pro banco 0
+
+
+Thread ID 7: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 7: 
+Saldo da conta indice 0: 389.00
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 0 não possui >=2269.00 para enviar pro banco 3
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 3 não possui >=1086.00 para enviar pro banco 0
+
+
+Thread ID 5: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 5: 
+Saldo da conta indice 0: 276.00
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 0 não possui >=2943.00 para enviar pro banco 2
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 0 não possui >=2537.00 para enviar pro banco 3
+
+
+Thread ID 5: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 5: 
+Saldo da conta indice 0: 2659.00
+
+
+Thread id 5: 
+Conta 0 transferiu 2517.00 para conta 1 com sucesso!
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 3 não possui >=1909.00 para enviar pro banco 0
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 3 não possui >=1801.00 para enviar pro banco 0
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 2 não possui >=2298.00 para enviar pro banco 0
+
+
+Thread id 2: 
+Conta 1 transferiu 1226.00 para conta 0 com sucesso!
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 1 não possui >=2205.00 para enviar pro banco 0
+
+
+Thread id 6: 
+Saldo da conta indice 0: 1368.00
+
+
+Thread id 6: 
+Conta 0 transferiu 730.00 para conta 2 com sucesso!
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 0 não possui >=1437.00 para enviar pro banco 4
+
+
+Thread id 2: 
+Conta 4 transferiu 375.00 para conta 0 com sucesso!
+
+
+Thread id 7: 
+Conta 4 transferiu 2062.00 para conta 0 com sucesso!
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 1 não possui >=1814.00 para enviar pro banco 0
+
+
+Thread ID 5: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 5: 
+Saldo da conta indice 0: 1799.00
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 0 não possui >=1938.00 para enviar pro banco 2
+
+
+Thread id 2: 
+Conta 1 transferiu 182.00 para conta 0 com sucesso!
+
+
+Thread ID 1: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 1: 
+Saldo da conta indice 0: 1981.00
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 3 não possui >=939.00 para enviar pro banco 0
+
+
+Thread id 6: 
+Saldo da conta indice 0: 1981.00
+
+
+Thread id 6: 
+Conta 0 transferiu 802.00 para conta 3 com sucesso!
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 0 não possui >=1938.00 para enviar pro banco 4
+
+
+Thread ID 1: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 1: 
+Saldo da conta indice 0: 851.00
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 0 não possui >=2842.00 para enviar pro banco 4
+
+
+Thread id 3: 
+Conta 2 transferiu 872.00 para conta 0 com sucesso!
+
+
+Thread ID 5: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 5: 
+Saldo da conta indice 0: 1723.00
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 0 não possui >=2300.00 para enviar pro banco 3
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 0 não possui >=2061.00 para enviar pro banco 3
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 4 não possui >=2927.00 para enviar pro banco 0
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 2 não possui >=2660.00 para enviar pro banco 0
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 3 não possui >=2143.00 para enviar pro banco 0
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 4 não possui >=2716.00 para enviar pro banco 0
+
+
+Thread ID 5: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 5: 
+Saldo da conta indice 0: 1723.00
+
+
+Thread id 5: 
+Conta 0 transferiu 1371.00 para conta 4 com sucesso!
+
+
+Thread id 6: 
+Conta 4 transferiu 368.00 para conta 0 com sucesso!
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 0 não possui >=991.00 para enviar pro banco 4
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 2 não possui >=2375.00 para enviar pro banco 0
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 0 não possui >=971.00 para enviar pro banco 3
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 0 não possui >=2629.00 para enviar pro banco 2
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 4 não possui >=589.00 para enviar pro banco 0
+
+
+Thread ID 6: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 6: 
+Saldo da conta indice 0: 724.00
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 0 não possui >=787.00 para enviar pro banco 2
+
+
+Thread ID 5: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 5: 
+Saldo da conta indice 0: 724.00
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 0 não possui >=1077.00 para enviar pro banco 4
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 4 não possui >=2100.00 para enviar pro banco 0
+
+
+Thread id 1: 
+Saldo da conta indice 0: 724.00
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 0 não possui >=1040.00 para enviar pro banco 2
+
+
+Thread id 2: 
+Conta 2 transferiu 31.00 para conta 0 com sucesso!
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 0 não possui >=956.00 para enviar pro banco 1
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 4 não possui >=1515.00 para enviar pro banco 0
+
+
+Thread ID 3: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 3: 
+Saldo da conta indice 0: 755.00
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 0 não possui >=2699.00 para enviar pro banco 4
+
+
+Thread ID 3: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 3: 
+Saldo da conta indice 0: 1497.00
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 0 não possui >=2399.00 para enviar pro banco 1
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 2 não possui >=148.00 para enviar pro banco 0
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 0 não possui >=2946.00 para enviar pro banco 3
+
+
+Thread ID 2: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 2: 
+Saldo da conta indice 0: 2754.00
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 0 não possui >=2902.00 para enviar pro banco 3
+
+
+Thread id 1: 
+Conta 2 transferiu 88.00 para conta 0 com sucesso!
+
+
+Thread id 7: 
+Erro durante a transferência: Conta 1 não possui >=1104.00 para enviar pro banco 0
+
+
+Thread id 5: 
+Conta 4 transferiu 195.00 para conta 0 com sucesso!
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 4 não possui >=2368.00 para enviar pro banco 0
+
+
+Thread ID 6: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 6: 
+Saldo da conta indice 0: 1755.00
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 0 não possui >=2912.00 para enviar pro banco 3
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 2 não possui >=2810.00 para enviar pro banco 0
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 4 não possui >=1272.00 para enviar pro banco 0
+
+
+Thread id 2: 
+Conta 0 transferiu 247.00 para conta 3 com sucesso!
+
+
+Thread ID 5: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 5: 
+Saldo da conta indice 0: 2231.00
+
+
+Thread id 5: 
+Conta 0 transferiu 1753.00 para conta 3 com sucesso!
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 2 não possui >=1555.00 para enviar pro banco 0
+
+
+Thread id 1: 
+Saldo da conta indice 0: 478.00
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 0 não possui >=963.00 para enviar pro banco 1
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 0 não possui >=1322.00 para enviar pro banco 2
+
+
+Thread id 3: 
+Saldo da conta indice 0: 478.00
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 0 não possui >=878.00 para enviar pro banco 1
+
+
+Thread ID 6: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 6: 
+Saldo da conta indice 0: 671.00
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 0 não possui >=2342.00 para enviar pro banco 4
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 4 não possui >=2487.00 para enviar pro banco 0
+
+
+Thread ID 1: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 1: 
+Saldo da conta indice 0: 592.00
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 0 não possui >=941.00 para enviar pro banco 2
+
+
+Thread ID 5: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 5: 
+Saldo da conta indice 0: 834.00
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 0 não possui >=2058.00 para enviar pro banco 2
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 3 não possui >=1157.00 para enviar pro banco 0
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 0 não possui >=1707.00 para enviar pro banco 3
+
+
+Thread id 6: 
+Erro durante a transferência: Conta 2 não possui >=2412.00 para enviar pro banco 0
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 2 não possui >=2893.00 para enviar pro banco 0
+
+
+Thread ID 5: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 5: 
+Saldo da conta indice 0: 1684.00
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 0 não possui >=2527.00 para enviar pro banco 4
+
+
+Thread id 1: 
+Conta 0 transferiu 416.00 para conta 3 com sucesso!
+
+
+Thread id 3: 
+Conta 4 transferiu 135.00 para conta 0 com sucesso!
+
+
+Thread id 3: 
+Conta 2 transferiu 203.00 para conta 0 com sucesso!
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 3 não possui >=1454.00 para enviar pro banco 0
+
+
+Thread ID 5: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 5: 
+Saldo da conta indice 0: 30.00
+
+
+Thread id 5: 
+Erro durante a transferência: Conta 0 não possui >=1378.00 para enviar pro banco 2
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 3 não possui >=2146.00 para enviar pro banco 0
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 3 não possui >=2616.00 para enviar pro banco 0
+
+
+Thread id 2: 
+Conta 2 transferiu 511.00 para conta 0 com sucesso!
+
+
+Thread ID 2: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 2: 
+Saldo da conta indice 0: 541.00
+
+
+Thread id 2: 
+Conta 0 transferiu 316.00 para conta 1 com sucesso!
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 4 não possui >=1967.00 para enviar pro banco 0
+
+
+Thread id 5: 
+Conta 3 transferiu 1625.00 para conta 0 com sucesso!
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 2 não possui >=612.00 para enviar pro banco 0
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 2 não possui >=613.00 para enviar pro banco 0
+
+
+Thread ID 5: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 5: 
+Saldo da conta indice 0: 3757.00
+
+
+Thread id 5: 
+Conta 0 transferiu 1434.00 para conta 4 com sucesso!
+
+
+Thread id 5: 
+Saldo da conta indice 0: 2323.00
+
+
+Thread id 5: 
+Conta 0 transferiu 73.00 para conta 3 com sucesso!
+
+
+Thread ID 1: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 1: 
+Saldo da conta indice 0: 2250.00
+
+
+Thread id 1: 
+Conta 0 transferiu 474.00 para conta 1 com sucesso!
+
+
+Thread id 2: 
+Conta 1 transferiu 1083.00 para conta 0 com sucesso!
+
+
+Thread id 3: 
+Conta 4 transferiu 1515.00 para conta 0 com sucesso!
+
+
+Thread ID 1: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 1: 
+Saldo da conta indice 0: 3435.00
+
+
+Thread id 1: 
+Conta 0 transferiu 1840.00 para conta 4 com sucesso!
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 3 não possui >=1273.00 para enviar pro banco 0
+
+
+Thread id 2: 
+Conta 1 transferiu 2042.00 para conta 0 com sucesso!
+
+
+Thread id 2: 
+Conta 2 transferiu 274.00 para conta 0 com sucesso!
+
+
+Thread id 2: 
+Conta 0 transferiu 1571.00 para conta 3 com sucesso!
+
+
+Thread id 2: 
+Conta 3 transferiu 624.00 para conta 0 com sucesso!
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 3 não possui >=416.00 para enviar pro banco 0
+
+
+Thread id 2: 
+Erro durante a transferência: Conta 2 não possui >=2728.00 para enviar pro banco 0
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 1 não possui >=1411.00 para enviar pro banco 0
+
+
+Thread id 3: 
+Conta 0 transferiu 2296.00 para conta 3 com sucesso!
+
+
+Thread ID 3: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 3: 
+Saldo da conta indice 0: 332.00
+
+
+Thread id 3: 
+Conta 0 transferiu 4.00 para conta 1 com sucesso!
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 4 não possui >=1241.00 para enviar pro banco 0
+
+
+Thread ID 3: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 3: 
+Saldo da conta indice 0: 328.00
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 0 não possui >=794.00 para enviar pro banco 3
+
+
+Thread id 1: 
+Conta 4 transferiu 496.00 para conta 0 com sucesso!
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 1 não possui >=2258.00 para enviar pro banco 0
+
+
+Thread ID 3: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 3: 
+Saldo da conta indice 0: 824.00
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 0 não possui >=2311.00 para enviar pro banco 3
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 0 não possui >=2352.00 para enviar pro banco 2
+
+
+Thread id 3: 
+Erro durante a transferência: Conta 2 não possui >=2140.00 para enviar pro banco 0
+
+
+Thread id 1: 
+Saldo da conta indice 0: 824.00
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 0 não possui >=1451.00 para enviar pro banco 1
+
+
+Thread ID 1: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 1: 
+Saldo da conta indice 0: 824.00
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 0 não possui >=2300.00 para enviar pro banco 4
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 3 não possui >=2536.00 para enviar pro banco 0
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 3 não possui >=2873.00 para enviar pro banco 0
+
+
+Thread ID 1: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 1: 
+Saldo da conta indice 0: 233.00
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 0 não possui >=2503.00 para enviar pro banco 1
+
+
+Thread ID 1: 
+Conta 0 nao ha saldo suficiente para retirada:: Thread id 1: 
+Saldo da conta indice 0: 233.00
+
+
+Thread id 1: 
+Erro durante a transferência: Conta 0 não possui >=1163.00 para enviar pro banco 2
+
+
+Thread id 7: 
+1537.00$ depositados na conta de indice 0 :D
+
+
+Thread id 6: 
+2132.00$ depositados na conta de indice 0 :D
+
+
+Thread id 6: 
+2962.00$ depositados na conta de indice 0 :D
+
+
+Thread id 4: 
+2026.00$ depositados na conta de indice 0 :D
+
+
+Thread id 5: 
+1402.00$ depositados na conta de indice 0 :D
+
+
+Thread id 2: 
+2488.00$ depositados na conta de indice 0 :D
+
+
+Thread id 7: 
+1622.00$ depositados na conta de indice 0 :D
+
+
+Thread id 1: 
+452.00$ depositados na conta de indice 0 :D
+
+
+Thread id 7: 
+2188.00$ depositados na conta de indice 0 :D
+
+
+Thread id 4: 
+246.00$ depositados na conta de indice 0 :D
+
+
+Thread id 7: 
+233.00$ depositados na conta de indice 0 :D
+
+
+Thread id 1: 
+108.00$ depositados na conta de indice 0 :D
+
+
+Thread id 4: 
+573.00$ depositados na conta de indice 0 :D
+
+
+Thread id 6: 
+773.00$ depositados na conta de indice 0 :D
+
+
+Thread id 1: 
+1208.00$ depositados na conta de indice 0 :D
+
+
+Thread id 2: 
+2588.00$ depositados na conta de indice 0 :D
+
+
+Thread id 2: 
+637.00$ depositados na conta de indice 0 :D
+
+
+Thread id 3: 
+24.00$ depositados na conta de indice 0 :D
+
+
+Thread id 2: 
+2346.00$ depositados na conta de indice 0 :D
+
+
+Thread id 5: 
+1602.00$ depositados na conta de indice 0 :D
+
+
+Thread id 1: 
+1251.00$ depositados na conta de indice 0 :D
+
+
+Thread id 2: 
+1041.00$ depositados na conta de indice 0 :D
+
+
+Thread id 4: 
+1646.00$ depositados na conta de indice 0 :D
+
+
+Thread id 6: 
+2861.00$ depositados na conta de indice 0 :D
+
+
+Thread id 4: 
+2571.00$ depositados na conta de indice 0 :D
+
+
+Thread id 5: 
+2883.00$ depositados na conta de indice 0 :D
+
+
+Thread id 7: 
+2126.00$ depositados na conta de indice 0 :D
+
+
+Thread id 6: 
+983.00$ depositados na conta de indice 0 :D
+
+
+Thread id 6: 
+791.00$ depositados na conta de indice 0 :D
+
+
+Thread id 7: 
+1827.00$ depositados na conta de indice 0 :D
+
+
+Thread id 4: 
+2627.00$ depositados na conta de indice 0 :D
+
+
+Thread id 2: 
+2537.00$ depositados na conta de indice 0 :D
+
+
+Thread id 2: 
+2257.00$ depositados na conta de indice 0 :D
+
+
+Thread id 3: 
+2286.00$ depositados na conta de indice 0 :D
+
+
+Thread id 5: 
+2648.00$ depositados na conta de indice 0 :D
+
+
+Thread id 7: 
+1517.00$ depositados na conta de indice 0 :D
+
+
+Thread id 4: 
+2228.00$ depositados na conta de indice 0 :D
+
+
+Thread id 3: 
+2596.00$ depositados na conta de indice 0 :D
+
+
+Thread id 4: 
+1638.00$ depositados na conta de indice 0 :D
+
+
+Thread id 6: 
+756.00$ depositados na conta de indice 0 :D
+
+
+Thread id 6: 
+1662.00$ depositados na conta de indice 0 :D
+
+
+Thread id 2: 
+1781.00$ depositados na conta de indice 0 :D
+
+
+Thread id 6: 
+2439.00$ depositados na conta de indice 0 :D
+
+
+Thread id 5: 
+2452.00$ depositados na conta de indice 0 :D
+
+
+Thread id 4: 
+2526.00$ depositados na conta de indice 0 :D
+
+
+Thread id 3: 
+566.00$ depositados na conta de indice 0 :D
+
+
+Thread id 6: 
+17.00$ depositados na conta de indice 0 :D
+
+
+Thread id 7: 
+1642.00$ depositados na conta de indice 0 :D
+
+
+Thread id 5: 
+2729.00$ depositados na conta de indice 0 :D
+
+
+Thread id 2: 
+2006.00$ depositados na conta de indice 0 :D
+
+
+Thread id 6: 
+552.00$ depositados na conta de indice 0 :D
+
+
+Thread id 1: 
+418.00$ depositados na conta de indice 0 :D
+
+
+Thread id 3: 
+537.00$ depositados na conta de indice 0 :D
+
+
+Thread id 6: 
+222.00$ depositados na conta de indice 0 :D
+
+
+Thread id 6: 
+293.00$ depositados na conta de indice 0 :D
+
+
+Thread id 2: 
+1483.00$ depositados na conta de indice 0 :D
+
+
+Thread id 2: 
+2652.00$ depositados na conta de indice 0 :D
+
+
+Thread id 7: 
+964.00$ depositados na conta de indice 0 :D
+
+
+Thread id 5: 
+2912.00$ depositados na conta de indice 0 :D
+
+
+Thread id 5: 
+524.00$ depositados na conta de indice 0 :D
+
+
+Thread id 6: 
+1446.00$ depositados na conta de indice 0 :D
+
+
+Thread id 3: 
+797.00$ depositados na conta de indice 0 :D
+
+
+Thread id 2: 
+2587.00$ depositados na conta de indice 0 :D
+
+
+Thread id 5: 
+2797.00$ depositados na conta de indice 0 :D
+
+
+Thread id 5: 
+1846.00$ depositados na conta de indice 0 :D
+
+
+Thread id 6: 
+193.00$ depositados na conta de indice 0 :D
+
+
+Thread id 1: 
+2661.00$ depositados na conta de indice 0 :D
+
+
+Thread id 5: 
+2221.00$ depositados na conta de indice 0 :D
+
+
+Thread id 5: 
+2826.00$ depositados na conta de indice 0 :D
+
+
+Thread id 1: 
+1517.00$ depositados na conta de indice 0 :D
+
+

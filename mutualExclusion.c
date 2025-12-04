@@ -17,55 +17,43 @@
  */
 
 #define BANK_ACCOUNTS 5
+#define OPERATIONS 300
 #include <stdio.h>        // printf()
 #include <stdlib.h>       // atoi(), exit(), ...
 #include <pthread.h>      // pthread types and functions
 #include "bankAccount.h"  // bank account info
-
 // utility function to identify even-odd numbers
 unsigned odd(unsigned long num) { return num % 2; }
 
-// simulate id performing 1000 transactions 
-void do100Transactions(unsigned long id) {
-        FILE *log = fopen("log.txt", "a");
-        fprintf(log, "thread id %u na funcao: \n", id);
-        fclose(log);
-        for (unsigned i = 0; i < 100; i++) {
-
-                if ( odd( id ) ) {  
-                        deposit(100.00);   // odd threads deposit
-                }
-                else {
-                        withdraw(100.00);  // even threads withdraw
-                }
-        }
-}
 
 void* child(void * buf) { 
         unsigned long childID = (unsigned long) buf;
 
-        FILE *log = fopen("log.txt", "a");
-        fprintf(log, "thread de id %u chama a funcao do100Transactions:\n", childID);
-        fclose(log);
+        double amount;
+        for (int i = 0; i < OPERATIONS; i++) {
+                unsigned int operation = getRandomIndexAccount();
+                unsigned int account = getRandomIndexAccount();
+                switch (operation) {
+                        case 0: // deposito
+                                amount = getRandomAmount();
+                                deposit(childID, account, amount);
+                        case 1: // saque
+                                amount = getRandomAmount();
+                                withdraw(childID, account, amount);
+                        case 2: // consulta de saldo
+                                checkAccountBalance(childID, account);
+                        case 3: // transferência entre contas 
+                                unsigned int destination_account;
+                                amount = getRandomAmount();
+                                do {
+                                        destination_account = getRandomIndexAccount();
+                                } while (destination_account == account);
+        
+                                moneyTransfer(childID, account, destination_account, amount);
+                }              
 
-        do100Transactions(childID);  
-        // simulando uma transferencia de dinheiro
-        // entre duas contas aleatorias
-        unsigned int index_sender = getRandomIndex();
-        unsigned int index_receiver;
-
-        do {
-                index_receiver = getRandomIndex();
         }
-        while(index_sender == index_receiver);
 
-        moneyTransfer(index_sender, index_receiver);
-
-        fprintf(log, "Saldo da conta indice %u: %.2lf\n",
-                 index_sender, checkAccountBalance(index_sender));
-        fprintf(log, "Saldo da conta indice %u: %.2lf\n",
-                index_receiver, checkAccountBalance(index_receiver));
-        fclose(log);
         return NULL;
 }
 
@@ -84,11 +72,10 @@ unsigned long processCommandLine(int argc, char** argv) {
 }
 
 int main(int argc, char** argv) {
-        // n consegui pensar em outra forma de limpar o log.txt 
-        // durante a execução do programa
-        FILE *log = fopen("log.txt", "w");
-        fflush(log);
-        fclose(log);
+
+        resetLogs();
+        setAccountsMutexes();
+
         pthread_t * children;                   // dynamic array of child threads
         unsigned long id = 0;                   // loop control variable
         unsigned long numThreads = 0;           // desired # of threads
@@ -105,8 +92,8 @@ int main(int argc, char** argv) {
                                         (void*) id );       // args to that function
         }
    
-        for (id = 0; id < numThreads; id++) {
-                pthread_join(children[id], NULL);
+        for (id = 1; id < numThreads; id++) {
+                pthread_join(children[id-1], NULL);
         }
         for (int i = 0; i < BANK_ACCOUNTS; i++) {
                 printf("\nThe final balance of the account of index %u using %lu threads is $%.2f.\n\n",

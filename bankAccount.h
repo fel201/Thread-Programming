@@ -5,12 +5,21 @@
 
 
 // Shared Variables
-pthread_mutex_t lock = PTHREAD_MUTEX_INITIALIZER;
+#ifndef BANK_ACCOUNT_H
+#include "log.h"
+pthread_mutex_t locks[BANK_ACCOUNTS];
 double bankAccountBalance[BANK_ACCOUNTS];
 
-int getRandomIndex() {
+void setAccountsMutexes() {
+        for (int i = 0; i < BANK_ACCOUNTS; i++) {
+                pthread_mutex_init(&locks[i], NULL);
+                bankAccountBalance[i] = 0.0;
+        }
+}
+
+int getRandomIndexAccount() {
+
         struct timespec time;
-        
         clock_gettime(CLOCK_REALTIME, &time);
         
         srand(time.tv_nsec);
@@ -18,61 +27,91 @@ int getRandomIndex() {
         return rd_account;
 }
 
-// add amount to bankAccountBalance
-void deposit(double amount) {
-        FILE *log = fopen("log.txt", "a");
-        unsigned int rd_account = getRandomIndex();
-
-        pthread_mutex_lock( &lock );
-        bankAccountBalance[rd_account] += amount;
-        pthread_mutex_unlock( &lock );
+double getRandomAmount() {
+        struct timespec time;
         
-        fprintf(log, "%.2lf$ transferidos para a conta de indice %u :D\n",
-                amount, rd_account
-        );
-        fclose(log);
+        clock_gettime(CLOCK_REALTIME, &time);
+        
+        srand(time.tv_nsec);
+        double amount = rand() % 3000;
+        return amount;
+}
+// add amount to bankAccountBalance
+void deposit(unsigned int tid, unsigned int account, double amount) {
+        
+        pthread_mutex_lock(&locks[account]);
+        bankAccountBalance[account] += amount;
+        depositLog(tid, account, amount);
+        pthread_mutex_unlock(&locks[account]);
+        
 }
 
 // subtract amount from bankAccountBalance
-void withdraw(double amount) {
-        FILE *log = fopen("log.txt", "a");
-        
-        unsigned int rd_account = getRandomIndex();
+void withdraw(unsigned int tid, unsigned int account, double amount) {
+        pthread_mutex_lock(&locks[account]);
 
-        if (amount > bankAccountBalance[rd_account]) {
-                fprintf(log, "Nao ha saldo suficiente para retirada na conta de indice %u: Saldo da conta: %.2lf\n",
-                        rd_account, bankAccountBalance);
+        if (bankAccountBalance[account] < amount) {
+                withdrawalLog(tid, account, amount, 0);
+                pthread_mutex_unlock(&locks[account]);
                 return;
         }
 
-        pthread_mutex_lock( &lock );
-        bankAccountBalance[rd_account] -= amount;
-        pthread_mutex_unlock( &lock );
+        bankAccountBalance[account] -= amount;
 
-        fprintf(log, "%.2lf$ foram retirados da conta de indice %u :D\n",
-                amount, rd_account
+        withdrawalLog(tid, account, amount, 0);
+
+        pthread_mutex_unlock(&locks[account]);
+}
+
+double checkAccountBalance(unsigned int tid, unsigned int account) {
+        pthread_mutex_lock(&locks[account]);
+        accountBalanceLog(tid, account, bankAccountBalance[account]);
+        pthread_mutex_unlock(&locks[account]);
+        return bankAccountBalance[account];
+}
+
+void moneyTransfer(
+        unsigned int tid, unsigned int account,
+        unsigned int destination_account, double amount
+) {
+        unsigned int first, second;
+        if (destination_account > account) {
+                first = account;
+                second = destination_account;
+        }
+        else {
+                first = destination_account;
+                second = account;        
+        }
+
+        pthread_mutex_lock(&locks[first]);
+        pthread_mutex_lock(&locks[second]);     
+
+        if (bankAccountBalance[account] < amount) {
+                transferLog(
+                        tid, account, destination_account,
+                        amount, 0
+                );
+                pthread_mutex_unlock(&locks[first]);
+                pthread_mutex_unlock(&locks[second]);
+                return;
+        }
+
+        bankAccountBalance[account] -= amount;
+        bankAccountBalance[destination_account] += amount;
+
+        transferLog(
+                tid, account, destination_account,
+                amount, 1
         );
-        fclose(log);
-}
 
-double checkAccountBalance(unsigned int bank_index) {
-        return bankAccountBalance[bank_index];
-}
-
-void moneyTransfer(unsigned int bankindex_sender, unsigned int bankindex_receiver) {
-        FILE *log = fopen("log.txt", "a");
-        if (bankAccountBalance[bankindex_sender] < 100) {
-                fprintf(log, "erro durante a transferência: conta %u não possui 100 para enviar pro banco %u\n",
-                bankindex_sender, bankindex_receiver);
-                fclose(log);
-                return;
-        }
-
-        bankAccountBalance[bankindex_sender] -= 100;
-        bankAccountBalance[bankindex_receiver] += 100;
-        fprintf(log, "conta %u transferiu 100.00$ para conta %u com sucesso!\n", 
-                bankindex_sender, bankindex_receiver);
+        pthread_mutex_unlock(&locks[first]);
+        pthread_mutex_unlock(&locks[second]);
 }
 void cleanup() {
-        pthread_mutex_destroy(&lock);
+        for (int i = 0; i < BANK_ACCOUNTS; i++) {
+                pthread_mutex_destroy(&locks[i]);
+        }
 }
+
+#endif
